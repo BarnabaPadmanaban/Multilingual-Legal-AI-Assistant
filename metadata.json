@@ -1,0 +1,7 @@
+{
+  "name": "Multilingual Legal AI Assistant",
+  "description": "An AI-powered assistant that automatically detects the language of an uploaded legal document, then summarizes, explains jargon, and answers questions in that same language, making complex legal text easy for anyone to understand.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
